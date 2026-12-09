@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-08T21:46:06.505782+00:00",
+  "updated_at": "2026-12-09T06:27:20.875088+00:00",
   "project": "DAMLA KENT",
   "unit": "certificates",
   "ipo_price": 7.59,
   "stock_symbol": "DMLKT.G",
   "total": 2214,
   "status": {
-    "available": 1645,
+    "available": 1644,
     "sold": 566,
-    "reserved": 3
+    "reserved": 4
   },
   "pricing": {
-    "available_value": 2211488438,
+    "available_value": 2210354447,
     "sold_value": 0,
-    "avg_available_price": 1344370,
+    "avg_available_price": 1344498,
     "min_available_price": 765335,
     "max_available_price": 2123851
   },
@@ -21,6 +21,19 @@
   "sold_24h": 2,
   "sold_7d": 6,
   "recent_changes": [
+    {
+      "ts": "2026-12-09T06:27:20.869935+00:00",
+      "id": 1813,
+      "label": "A9 · Ada 2474",
+      "no": "26",
+      "room": "2+1",
+      "net_area": 76.57,
+      "price": 1133991,
+      "from": 1,
+      "to": 3,
+      "from_key": "available",
+      "to_key": "reserved"
+    },
     {
       "ts": "2026-12-08T21:46:06.500435+00:00",
       "id": 1933,
@@ -527,19 +540,6 @@
       "to": 2,
       "from_key": "reserved",
       "to_key": "sold"
-    },
-    {
-      "ts": "2026-11-16T13:22:09.780977+00:00",
-      "id": 718,
-      "label": "C3 · Ada 2473",
-      "no": "27",
-      "room": "2+1",
-      "net_area": 58.2,
-      "price": 900608,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
     }
   ],
   "available_by_room": {
@@ -4093,13 +4093,6 @@
         "block": "A14",
         "no": "17",
         "price": 1133945,
-        "net_area": 76.57
-      },
-      {
-        "id": 1813,
-        "block": "A9 · Ada 2474",
-        "no": "26",
-        "price": 1133991,
         "net_area": 76.57
       },
       {
@@ -12081,10 +12074,10 @@
     {
       "key": "2+1",
       "total": 1076,
-      "available": 787,
+      "available": 786,
       "sold": 288,
-      "reserved": 1,
-      "avg_available_price": 1096249,
+      "reserved": 2,
+      "avg_available_price": 1096201,
       "min_available_price": 863040,
       "max_available_price": 1594208
     },
@@ -12335,13 +12328,13 @@
       "name": "A9",
       "island": "2474",
       "parcel": "2",
-      "avg_available_price": 1313661,
+      "avg_available_price": 1320848,
       "min_available_price": 943525,
       "max_available_price": 1510918,
       "total": 30,
-      "available": 26,
+      "available": 25,
       "sold": 4,
-      "reserved": 0,
+      "reserved": 1,
       "label": "A9 · Ada 2474"
     },
     {
