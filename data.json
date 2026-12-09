@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T06:27:20.875088+00:00",
+  "updated_at": "2026-12-09T22:05:15.279093+00:00",
   "project": "DAMLA KENT",
   "unit": "certificates",
   "ipo_price": 7.59,
@@ -7,8 +7,8 @@
   "total": 2214,
   "status": {
     "available": 1644,
-    "sold": 566,
-    "reserved": 4
+    "sold": 567,
+    "reserved": 3
   },
   "pricing": {
     "available_value": 2210354447,
@@ -18,9 +18,22 @@
     "max_available_price": 2123851
   },
   "tracking_since": "2026-08-21T07:25:07.857593+00:00",
-  "sold_24h": 2,
+  "sold_24h": 1,
   "sold_7d": 6,
   "recent_changes": [
+    {
+      "ts": "2026-12-09T22:05:15.264638+00:00",
+      "id": 2117,
+      "label": "E1 · Ada 2474",
+      "no": "13",
+      "room": "4+1",
+      "net_area": 137.97,
+      "price": 1986012,
+      "from": 3,
+      "to": 2,
+      "from_key": "reserved",
+      "to_key": "sold"
+    },
     {
       "ts": "2026-12-09T06:27:20.869935+00:00",
       "id": 1813,
@@ -527,19 +540,6 @@
       "to": 3,
       "from_key": "available",
       "to_key": "reserved"
-    },
-    {
-      "ts": "2026-11-16T13:22:09.780977+00:00",
-      "id": 748,
-      "label": "C4 · Ada 2473",
-      "no": "22",
-      "room": "2+1",
-      "net_area": 58.2,
-      "price": 888673,
-      "from": 3,
-      "to": 2,
-      "from_key": "reserved",
-      "to_key": "sold"
     }
   ],
   "available_by_room": {
@@ -12095,8 +12095,8 @@
       "key": "4+1",
       "total": 205,
       "available": 180,
-      "sold": 23,
-      "reserved": 2,
+      "sold": 24,
+      "reserved": 1,
       "avg_available_price": 1941884,
       "min_available_price": 1833345,
       "max_available_price": 2123851
@@ -12684,8 +12684,8 @@
       "max_available_price": 2123851,
       "total": 14,
       "available": 11,
-      "sold": 2,
-      "reserved": 1,
+      "sold": 3,
+      "reserved": 0,
       "label": "E1 · Ada 2474"
     },
     {
