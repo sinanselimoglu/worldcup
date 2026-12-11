@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:05:23.778681+00:00",
+  "updated_at": "2026-12-11T05:20:48.632633+00:00",
   "project": "DAMLA KENT",
   "unit": "certificates",
   "ipo_price": 7.59,
@@ -18,8 +18,8 @@
     "max_available_price": 2123851
   },
   "tracking_since": "2026-08-21T07:25:07.857593+00:00",
-  "sold_24h": 1,
-  "sold_7d": 6,
+  "sold_24h": 0,
+  "sold_7d": 5,
   "recent_changes": [
     {
       "ts": "2026-12-10T11:05:23.775442+00:00",
