@@ -1,26 +1,52 @@
 {
-  "updated_at": "2026-12-13T20:56:40.629386+00:00",
+  "updated_at": "2026-12-14T09:24:35.833837+00:00",
   "project": "DAMLA KENT",
   "unit": "certificates",
   "ipo_price": 7.59,
   "stock_symbol": "DMLKT.G",
   "total": 2214,
   "status": {
-    "available": 1641,
-    "sold": 567,
+    "available": 1640,
+    "sold": 568,
     "reserved": 6
   },
   "pricing": {
-    "available_value": 2206554321,
+    "available_value": 2205617022,
     "sold_value": 0,
-    "avg_available_price": 1344640,
+    "avg_available_price": 1344888,
     "min_available_price": 765335,
     "max_available_price": 2123851
   },
   "tracking_since": "2026-08-21T07:25:07.857593+00:00",
-  "sold_24h": 0,
-  "sold_7d": 4,
+  "sold_24h": 1,
+  "sold_7d": 5,
   "recent_changes": [
+    {
+      "ts": "2026-12-14T09:24:35.825583+00:00",
+      "id": 981,
+      "label": "C10",
+      "no": "21",
+      "room": "2+1",
+      "net_area": 59.53,
+      "price": 937299,
+      "from": 1,
+      "to": 3,
+      "from_key": "available",
+      "to_key": "reserved"
+    },
+    {
+      "ts": "2026-12-14T09:24:35.825583+00:00",
+      "id": 806,
+      "label": "C6",
+      "no": "8",
+      "room": "2+1",
+      "net_area": 59.53,
+      "price": 898316,
+      "from": 3,
+      "to": 2,
+      "from_key": "reserved",
+      "to_key": "sold"
+    },
     {
       "ts": "2026-12-11T22:54:56.880932+00:00",
       "id": 2197,
@@ -510,32 +536,6 @@
       "room": "3+1",
       "net_area": 103.88,
       "price": 1463690,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
-    },
-    {
-      "ts": "2026-11-17T16:41:11.384266+00:00",
-      "id": 951,
-      "label": "C9",
-      "no": "27",
-      "room": "2+1",
-      "net_area": 59.53,
-      "price": 946831,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
-    },
-    {
-      "ts": "2026-11-17T16:41:11.384266+00:00",
-      "id": 950,
-      "label": "C9",
-      "no": "26",
-      "room": "2+1",
-      "net_area": 59.53,
-      "price": 919523,
       "from": 1,
       "to": 3,
       "from_key": "available",
@@ -1896,13 +1896,6 @@
         "no": "31",
         "price": 936566,
         "net_area": 58.2
-      },
-      {
-        "id": 981,
-        "block": "C10",
-        "no": "21",
-        "price": 937299,
-        "net_area": 59.53
       },
       {
         "id": 1070,
@@ -12053,10 +12046,10 @@
     {
       "key": "2+1",
       "total": 1076,
-      "available": 784,
-      "sold": 288,
+      "available": 783,
+      "sold": 289,
       "reserved": 4,
-      "avg_available_price": 1096118,
+      "avg_available_price": 1096321,
       "min_available_price": 863040,
       "max_available_price": 1594208
     },
@@ -12507,8 +12500,8 @@
       "max_available_price": 1525504,
       "total": 42,
       "available": 24,
-      "sold": 17,
-      "reserved": 1,
+      "sold": 18,
+      "reserved": 0,
       "label": "C6"
     },
     {
@@ -13048,13 +13041,13 @@
       "name": "C10",
       "island": "2473",
       "parcel": "2",
-      "avg_available_price": 1163138,
+      "avg_available_price": 1170423,
       "min_available_price": 888589,
       "max_available_price": 1632442,
       "total": 42,
-      "available": 32,
+      "available": 31,
       "sold": 10,
-      "reserved": 0,
+      "reserved": 1,
       "label": "C10"
     },
     {
