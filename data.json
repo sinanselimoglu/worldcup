@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:24:35.833837+00:00",
+  "updated_at": "2026-12-15T07:21:30.800094+00:00",
   "project": "DAMLA KENT",
   "unit": "certificates",
   "ipo_price": 7.59,
@@ -7,8 +7,8 @@
   "total": 2214,
   "status": {
     "available": 1640,
-    "sold": 568,
-    "reserved": 6
+    "sold": 570,
+    "reserved": 4
   },
   "pricing": {
     "available_value": 2205617022,
@@ -18,9 +18,35 @@
     "max_available_price": 2123851
   },
   "tracking_since": "2026-08-21T07:25:07.857593+00:00",
-  "sold_24h": 1,
-  "sold_7d": 5,
+  "sold_24h": 3,
+  "sold_7d": 6,
   "recent_changes": [
+    {
+      "ts": "2026-12-15T07:21:30.795795+00:00",
+      "id": 1813,
+      "label": "A9 · Ada 2474",
+      "no": "26",
+      "room": "2+1",
+      "net_area": 76.57,
+      "price": 1133991,
+      "from": 3,
+      "to": 2,
+      "from_key": "reserved",
+      "to_key": "sold"
+    },
+    {
+      "ts": "2026-12-15T07:21:30.795795+00:00",
+      "id": 1604,
+      "label": "A2 · Ada 2474",
+      "no": "21",
+      "room": "2+1",
+      "net_area": 76.57,
+      "price": 1121323,
+      "from": 3,
+      "to": 2,
+      "from_key": "reserved",
+      "to_key": "sold"
+    },
     {
       "ts": "2026-12-14T09:24:35.825583+00:00",
       "id": 981,
@@ -514,32 +540,6 @@
       "to": 2,
       "from_key": "reserved",
       "to_key": "sold"
-    },
-    {
-      "ts": "2026-11-19T21:11:41.337847+00:00",
-      "id": 1552,
-      "label": "F5 · Ada 2473",
-      "no": "8",
-      "room": "3+1",
-      "net_area": 107.41,
-      "price": 1561100,
-      "from": 3,
-      "to": 2,
-      "from_key": "reserved",
-      "to_key": "sold"
-    },
-    {
-      "ts": "2026-11-19T12:47:23.571649+00:00",
-      "id": 78,
-      "label": "A3 · Ada 2473",
-      "no": "21",
-      "room": "3+1",
-      "net_area": 103.88,
-      "price": 1463690,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
     }
   ],
   "available_by_room": {
@@ -12047,8 +12047,8 @@
       "key": "2+1",
       "total": 1076,
       "available": 783,
-      "sold": 289,
-      "reserved": 4,
+      "sold": 291,
+      "reserved": 2,
       "avg_available_price": 1096321,
       "min_available_price": 863040,
       "max_available_price": 1594208
@@ -12123,8 +12123,8 @@
       "max_available_price": 1708276,
       "total": 26,
       "available": 17,
-      "sold": 8,
-      "reserved": 1,
+      "sold": 9,
+      "reserved": 0,
       "label": "A2 · Ada 2474"
     },
     {
@@ -12305,8 +12305,8 @@
       "max_available_price": 1510918,
       "total": 30,
       "available": 25,
-      "sold": 4,
-      "reserved": 1,
+      "sold": 5,
+      "reserved": 0,
       "label": "A9 · Ada 2474"
     },
     {
