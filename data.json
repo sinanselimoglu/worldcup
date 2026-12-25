@@ -1,26 +1,65 @@
 {
-  "updated_at": "2026-12-25T04:45:07.008282+00:00",
+  "updated_at": "2026-12-25T11:56:58.728791+00:00",
   "project": "DAMLA KENT",
   "unit": "certificates",
   "ipo_price": 7.59,
   "stock_symbol": "DMLKT.G",
   "total": 2214,
   "status": {
-    "available": 1631,
-    "sold": 579,
-    "reserved": 4
+    "available": 1629,
+    "sold": 580,
+    "reserved": 5
   },
   "pricing": {
-    "available_value": 2192845387,
+    "available_value": 2190455897,
     "sold_value": 0,
-    "avg_available_price": 1344479,
+    "avg_available_price": 1344663,
     "min_available_price": 765335,
     "max_available_price": 2123851
   },
   "tracking_since": "2026-08-21T07:25:07.857593+00:00",
-  "sold_24h": 0,
+  "sold_24h": 1,
   "sold_7d": 6,
   "recent_changes": [
+    {
+      "ts": "2026-12-25T11:56:58.722922+00:00",
+      "id": 916,
+      "label": "C8",
+      "no": "37",
+      "room": "2+1",
+      "net_area": 58.2,
+      "price": 909727,
+      "from": 3,
+      "to": 2,
+      "from_key": "reserved",
+      "to_key": "sold"
+    },
+    {
+      "ts": "2026-12-25T11:56:58.722922+00:00",
+      "id": 832,
+      "label": "C6",
+      "no": "34",
+      "room": "2+1",
+      "net_area": 58.2,
+      "price": 906882,
+      "from": 1,
+      "to": 3,
+      "from_key": "available",
+      "to_key": "reserved"
+    },
+    {
+      "ts": "2026-12-25T11:56:58.722922+00:00",
+      "id": 113,
+      "label": "A4 · Ada 2473",
+      "no": "28",
+      "room": "3+1",
+      "net_area": 103.88,
+      "price": 1482608,
+      "from": 1,
+      "to": 3,
+      "from_key": "available",
+      "to_key": "reserved"
+    },
     {
       "ts": "2026-12-24T12:14:28.882241+00:00",
       "id": 1732,
@@ -501,45 +540,6 @@
       "to": 2,
       "from_key": "reserved",
       "to_key": "sold"
-    },
-    {
-      "ts": "2026-11-30T11:06:35.486338+00:00",
-      "id": 1933,
-      "label": "C1 · Ada 2474",
-      "no": "16",
-      "room": "2+1",
-      "net_area": 58.2,
-      "price": 908029,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
-    },
-    {
-      "ts": "2026-11-27T13:30:14.391721+00:00",
-      "id": 746,
-      "label": "C4 · Ada 2473",
-      "no": "20",
-      "room": "2+1",
-      "net_area": 59.53,
-      "price": 913053,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
-    },
-    {
-      "ts": "2026-11-26T11:55:07.420059+00:00",
-      "id": 583,
-      "label": "B3",
-      "no": "11",
-      "room": "1+1",
-      "net_area": 41.94,
-      "price": 754255,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
     }
   ],
   "available_by_room": {
@@ -1062,13 +1062,6 @@
         "block": "C18",
         "no": "22",
         "price": 906660,
-        "net_area": 58.2
-      },
-      {
-        "id": 832,
-        "block": "C6",
-        "no": "34",
-        "price": 906882,
         "net_area": 58.2
       },
       {
@@ -8788,13 +8781,6 @@
         "net_area": 103.88
       },
       {
-        "id": 113,
-        "block": "A4 · Ada 2473",
-        "no": "28",
-        "price": 1482608,
-        "net_area": 103.88
-      },
-      {
         "id": 1002,
         "block": "C10",
         "no": "42",
@@ -11983,20 +11969,20 @@
     {
       "key": "2+1",
       "total": 1076,
-      "available": 779,
-      "sold": 295,
+      "available": 778,
+      "sold": 296,
       "reserved": 2,
-      "avg_available_price": 1096560,
+      "avg_available_price": 1096804,
       "min_available_price": 863040,
       "max_available_price": 1594208
     },
     {
       "key": "3+1",
       "total": 758,
-      "available": 658,
+      "available": 657,
       "sold": 99,
-      "reserved": 1,
-      "avg_available_price": 1490002,
+      "reserved": 2,
+      "avg_available_price": 1490013,
       "min_available_price": 1384916,
       "max_available_price": 2012508
     },
@@ -12094,13 +12080,13 @@
       "name": "A4",
       "island": "2473",
       "parcel": "2",
-      "avg_available_price": 1279497,
+      "avg_available_price": 1271372,
       "min_available_price": 1070653,
       "max_available_price": 1489526,
       "total": 28,
-      "available": 26,
+      "available": 25,
       "sold": 2,
-      "reserved": 0,
+      "reserved": 1,
       "label": "A4 · Ada 2473"
     },
     {
@@ -12432,13 +12418,13 @@
       "name": "C6",
       "island": "2473",
       "parcel": "2",
-      "avg_available_price": 1179882,
+      "avg_available_price": 1191752,
       "min_available_price": 866294,
       "max_available_price": 1525504,
       "total": 42,
-      "available": 24,
+      "available": 23,
       "sold": 18,
-      "reserved": 0,
+      "reserved": 1,
       "label": "C6"
     },
     {
@@ -12463,8 +12449,8 @@
       "max_available_price": 1512012,
       "total": 45,
       "available": 11,
-      "sold": 33,
-      "reserved": 1,
+      "sold": 34,
+      "reserved": 0,
       "label": "C8"
     },
     {
