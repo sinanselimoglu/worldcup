@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-28T00:36:20.214652+00:00",
+  "updated_at": "2026-12-28T07:44:31.401762+00:00",
   "project": "DAMLA KENT",
   "unit": "certificates",
   "ipo_price": 7.59,
   "stock_symbol": "DMLKT.G",
   "total": 2214,
   "status": {
-    "available": 1629,
+    "available": 1627,
     "sold": 580,
-    "reserved": 5
+    "reserved": 7
   },
   "pricing": {
-    "available_value": 2190455897,
+    "available_value": 2187952396,
     "sold_value": 0,
-    "avg_available_price": 1344663,
+    "avg_available_price": 1344777,
     "min_available_price": 765335,
     "max_available_price": 2123851
   },
@@ -21,6 +21,32 @@
   "sold_24h": 0,
   "sold_7d": 5,
   "recent_changes": [
+    {
+      "ts": "2026-12-28T07:44:31.396874+00:00",
+      "id": 2198,
+      "label": "F1 · Ada 2474",
+      "no": "6",
+      "room": "3+1",
+      "net_area": 107.41,
+      "price": 1586460,
+      "from": 1,
+      "to": 3,
+      "from_key": "available",
+      "to_key": "reserved"
+    },
+    {
+      "ts": "2026-12-28T07:44:31.396874+00:00",
+      "id": 710,
+      "label": "C3 · Ada 2473",
+      "no": "19",
+      "room": "2+1",
+      "net_area": 59.53,
+      "price": 917041,
+      "from": 1,
+      "to": 3,
+      "from_key": "available",
+      "to_key": "reserved"
+    },
     {
       "ts": "2026-12-25T11:56:58.722922+00:00",
       "id": 916,
@@ -514,32 +540,6 @@
       "to": 3,
       "from_key": "available",
       "to_key": "reserved"
-    },
-    {
-      "ts": "2026-12-01T18:42:05.787873+00:00",
-      "id": 806,
-      "label": "C6",
-      "no": "8",
-      "room": "2+1",
-      "net_area": 59.53,
-      "price": 898316,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
-    },
-    {
-      "ts": "2026-12-01T18:42:05.787873+00:00",
-      "id": 746,
-      "label": "C4 · Ada 2473",
-      "no": "20",
-      "room": "2+1",
-      "net_area": 59.53,
-      "price": 913053,
-      "from": 3,
-      "to": 2,
-      "from_key": "reserved",
-      "to_key": "sold"
     }
   ],
   "available_by_room": {
@@ -1265,13 +1265,6 @@
         "block": "C17",
         "no": "9",
         "price": 916864,
-        "net_area": 59.53
-      },
-      {
-        "id": 710,
-        "block": "C3 · Ada 2473",
-        "no": "19",
-        "price": 917041,
         "net_area": 59.53
       },
       {
@@ -10342,13 +10335,6 @@
         "net_area": 107.41
       },
       {
-        "id": 2198,
-        "block": "F1 · Ada 2474",
-        "no": "6",
-        "price": 1586460,
-        "net_area": 107.41
-      },
-      {
         "id": 2228,
         "block": "F4 · Ada 2474",
         "no": "6",
@@ -11969,20 +11955,20 @@
     {
       "key": "2+1",
       "total": 1076,
-      "available": 778,
+      "available": 777,
       "sold": 296,
-      "reserved": 2,
-      "avg_available_price": 1096804,
+      "reserved": 3,
+      "avg_available_price": 1097036,
       "min_available_price": 863040,
       "max_available_price": 1594208
     },
     {
       "key": "3+1",
       "total": 758,
-      "available": 657,
+      "available": 656,
       "sold": 99,
-      "reserved": 2,
-      "avg_available_price": 1490013,
+      "reserved": 3,
+      "avg_available_price": 1489866,
       "min_available_price": 1384916,
       "max_available_price": 2012508
     },
@@ -12340,13 +12326,13 @@
       "name": "C3",
       "island": "2473",
       "parcel": "2",
-      "avg_available_price": 1191085,
+      "avg_available_price": 1204134,
       "min_available_price": 900501,
       "max_available_price": 1681774,
       "total": 35,
-      "available": 22,
+      "available": 21,
       "sold": 13,
-      "reserved": 0,
+      "reserved": 1,
       "label": "C3 · Ada 2473"
     },
     {
@@ -12704,13 +12690,13 @@
       "name": "F1",
       "island": "2474",
       "parcel": "2",
-      "avg_available_price": 1607422,
+      "avg_available_price": 1612662,
       "min_available_price": 1528409,
       "max_available_price": 1690982,
       "total": 10,
-      "available": 5,
+      "available": 4,
       "sold": 5,
-      "reserved": 0,
+      "reserved": 1,
       "label": "F1 · Ada 2474"
     },
     {
