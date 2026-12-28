@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:44:31.401762+00:00",
+  "updated_at": "2026-12-28T18:35:14.017786+00:00",
   "project": "DAMLA KENT",
   "unit": "certificates",
   "ipo_price": 7.59,
@@ -7,8 +7,8 @@
   "total": 2214,
   "status": {
     "available": 1627,
-    "sold": 580,
-    "reserved": 7
+    "sold": 583,
+    "reserved": 4
   },
   "pricing": {
     "available_value": 2187952396,
@@ -18,9 +18,48 @@
     "max_available_price": 2123851
   },
   "tracking_since": "2026-08-21T07:25:07.857593+00:00",
-  "sold_24h": 0,
-  "sold_7d": 5,
+  "sold_24h": 3,
+  "sold_7d": 8,
   "recent_changes": [
+    {
+      "ts": "2026-12-28T18:35:14.012100+00:00",
+      "id": 2198,
+      "label": "F1 · Ada 2474",
+      "no": "6",
+      "room": "3+1",
+      "net_area": 107.41,
+      "price": 1586460,
+      "from": 3,
+      "to": 2,
+      "from_key": "reserved",
+      "to_key": "sold"
+    },
+    {
+      "ts": "2026-12-28T18:35:14.012100+00:00",
+      "id": 1310,
+      "label": "D2",
+      "no": "23",
+      "room": "3+1",
+      "net_area": 108.95,
+      "price": 1503131,
+      "from": 3,
+      "to": 2,
+      "from_key": "reserved",
+      "to_key": "sold"
+    },
+    {
+      "ts": "2026-12-28T18:35:14.012100+00:00",
+      "id": 832,
+      "label": "C6",
+      "no": "34",
+      "room": "2+1",
+      "net_area": 58.2,
+      "price": 906882,
+      "from": 3,
+      "to": 2,
+      "from_key": "reserved",
+      "to_key": "sold"
+    },
     {
       "ts": "2026-12-28T07:44:31.396874+00:00",
       "id": 2198,
@@ -501,45 +540,6 @@
       "to": 2,
       "from_key": "reserved",
       "to_key": "sold"
-    },
-    {
-      "ts": "2026-12-02T15:28:11.132751+00:00",
-      "id": 1716,
-      "label": "A6 · Ada 2474",
-      "no": "14",
-      "room": "3+1",
-      "net_area": 103.88,
-      "price": 1430783,
-      "from": 3,
-      "to": 2,
-      "from_key": "reserved",
-      "to_key": "sold"
-    },
-    {
-      "ts": "2026-12-01T18:42:05.787873+00:00",
-      "id": 2117,
-      "label": "E1 · Ada 2474",
-      "no": "13",
-      "room": "4+1",
-      "net_area": 137.97,
-      "price": 1986012,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
-    },
-    {
-      "ts": "2026-12-01T18:42:05.787873+00:00",
-      "id": 1716,
-      "label": "A6 · Ada 2474",
-      "no": "14",
-      "room": "3+1",
-      "net_area": 103.88,
-      "price": 1430783,
-      "from": 1,
-      "to": 3,
-      "from_key": "available",
-      "to_key": "reserved"
     }
   ],
   "available_by_room": {
@@ -11956,8 +11956,8 @@
       "key": "2+1",
       "total": 1076,
       "available": 777,
-      "sold": 296,
-      "reserved": 3,
+      "sold": 297,
+      "reserved": 2,
       "avg_available_price": 1097036,
       "min_available_price": 863040,
       "max_available_price": 1594208
@@ -11966,8 +11966,8 @@
       "key": "3+1",
       "total": 758,
       "available": 656,
-      "sold": 99,
-      "reserved": 3,
+      "sold": 101,
+      "reserved": 1,
       "avg_available_price": 1489866,
       "min_available_price": 1384916,
       "max_available_price": 2012508
@@ -12409,8 +12409,8 @@
       "max_available_price": 1525504,
       "total": 42,
       "available": 23,
-      "sold": 18,
-      "reserved": 1,
+      "sold": 19,
+      "reserved": 0,
       "label": "C6"
     },
     {
@@ -12474,8 +12474,8 @@
       "max_available_price": 2006505,
       "total": 27,
       "available": 21,
-      "sold": 5,
-      "reserved": 1,
+      "sold": 6,
+      "reserved": 0,
       "label": "D2"
     },
     {
@@ -12695,8 +12695,8 @@
       "max_available_price": 1690982,
       "total": 10,
       "available": 4,
-      "sold": 5,
-      "reserved": 1,
+      "sold": 6,
+      "reserved": 0,
       "label": "F1 · Ada 2474"
     },
     {
